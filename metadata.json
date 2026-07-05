@@ -1,0 +1,6 @@
+{
+  "name": "Math and Engineering Tutor",
+  "description": "A highly structured visual tutor that explains handwritten math equations, matrices, and engineering diagrams step-by-step.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
